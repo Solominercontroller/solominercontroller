@@ -14,9 +14,9 @@ Pick the package for your algorithm and system (Windows or Linux):
 
 | Algorithm | Networks |
 |-----------|----------|
-| SHA-256   | BTC, BCH, BTCS, WJK, BCH2, DGB |
-| scrypt    | LTC (+ merged DOGE), DGB, CAT |
-| BLAKE2b   | BTCB2, XBTC |
+| SHA-256   | Bitcoin (BTC), Bitcoin Cash (BCH), Bitcoin Silver (BTCS), WojakCoin (WJK), Bitcoin Cash 2 (BCH2), DigiByte (DGB) |
+| scrypt    | Litecoin (LTC), DigiByte (DGB), Catcoin (CAT) — each with merged Dogecoin (DOGE) |
+| BLAKE2b   | Bitcoin Knots (BTCB2), Bitcoin Knots Cash (XBTC) |
 
 ## How to start
 
