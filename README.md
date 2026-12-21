@@ -39,3 +39,5 @@ code may contain errors, so it is provided without warranty.
 ## Contact
 
 kontakt@solominercontroller.com
+
+Website: https://solominercontroller.com
