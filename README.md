@@ -29,7 +29,7 @@ Pick the package for your algorithm and system (Windows or Linux):
 The program downloads and installs the network nodes by itself. They are
 **unmodified official releases** of each project; the program verifies the
 publisher's checksum and a digitally signed list before installing, and writes
-a `SOURCE.txt` next to each node so anyone can check where it came from.
+a `SOURCE.txt` next to each node so anyone can check where it came from. 
 
 ## License
 
